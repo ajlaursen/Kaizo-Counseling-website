@@ -1,0 +1,109 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f4f6fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1.25rem;
+}
+
+main {
+  width: min(100%, 680px);
+  overflow: hidden;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 24px 70px rgb(23 32 51 / 12%);
+}
+
+.stripe {
+  height: 14px;
+  background: repeating-linear-gradient(
+    135deg,
+    #f4b740 0 18px,
+    #172033 18px 36px
+  );
+}
+
+.content {
+  padding: clamp(2rem, 7vw, 4.5rem);
+  text-align: center;
+}
+
+.icon {
+  display: inline-grid;
+  width: 76px;
+  height: 76px;
+  place-items: center;
+  margin-bottom: 1.25rem;
+  border-radius: 50%;
+  background: #fff3d8;
+  font-size: 2.5rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  color: #a46700;
+  font-size: 0.78rem;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+}
+
+.intro {
+  max-width: 440px;
+  margin: 1rem auto 0;
+  color: #5b6475;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.contact {
+  margin-top: 2.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid #e8ebf1;
+}
+
+.contact h2 {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+}
+
+.details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1.75rem;
+}
+
+a {
+  color: #34425d;
+  text-decoration-color: #c5ccd8;
+  text-underline-offset: 4px;
+}
+
+a:hover {
+  color: #a46700;
+}
+
+a:focus-visible {
+  outline: 3px solid #f4b740;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
